@@ -10,9 +10,10 @@ public class Main {
 
 
 
-        Let41 l = new Let41();
+        Let34 l = new Let34();
 
-        l.firstMissingPositive(new int[]{2,3,1});
+
+        l.searchRange(new int[]{5,6,6,6,6,6,7,8}, 6);
 
 
 
